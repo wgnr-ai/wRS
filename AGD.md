@@ -2,7 +2,7 @@
 
 The first certified output of the wRS protocol. Coined, written, and evidence-backed by
 [wgnr.ai](https://wgnr.ai); the term was checked for prior use before publication (no
-prior use found in its domain). Shipped to every agent in a production Agent Zero fleet as
+prior use found in its domain). Shipped to every agent in a production wgnr.ai Ops (built on Agent Zero) fleet as
 a system-prompt directive under explicit Principal approval: a pasted-approval ship, not a
 fast-track one, because fast-track did not yet exist.
 
